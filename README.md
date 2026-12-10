@@ -4,13 +4,7 @@
 
 ### MCA Student | Aspiring Software Developer | Python & AI/ML Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+Enthusiast;Python+%7C+AI%2FML+Enthusiast;IoT+%26+Smart+Technology+Explorer;Building+Real-World+Projects;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer+Enthusiast;Python+%7C+AI%2FML+Enthusiast;IoT+%26+Smart+Technology+Explorer;Building+Real-World+Projects;Always+Learning+Something+New)!" alt="Typing SVG" />
 
-\<br/>
-
-\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)"> \<img src="[https://komarev.com/ghpvc/?username=pg35987711-hue&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=pg35987711-hue\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/> \</a> \<a href="[https://github.com/pg35987711-hue?tab=followers](https://github.com/pg35987711-hue?tab=followers)"> \<img src="[https://img.shields.io/github/followers/pg35987711-hue?style=for-the-badge&logo=github&label=Followers&color=blue](https://img.shields.io/github/followers/pg35987711-hue?style=for-the-badge\&logo=github\&label=Followers\&color=blue)" alt="Followers"/> \</a> \<a href="[https://github.com/pg35987711-hue?tab=repositories](https://github.com/pg35987711-hue?tab=repositories)"> \<img src="[https://img.shields.io/github/stars/pg35987711-hue?style=for-the-badge&logo=github&label=Total%20Stars&color=yellow](https://img.shields.io/github/stars/pg35987711-hue?style=for-the-badge\&logo=github\&label=Total%20Stars\&color=yellow)" alt="Stars"/> \</a>
-
-\</div>
 
 ---
 
