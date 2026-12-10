@@ -1,192 +1,90 @@
-\<div align="center">
-
-# 👋 Hi, I'm Pankaj Gupta
-
-### MCA Student | Aspiring Software Developer | Python & AI/ML Enthusiast
-
-
-
----
-
-## 🚀 About Me
-
-\<img align="right" alt="Coding GIF" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
-
-- 🎓 Currently pursuing **Master of Computer Applications (MCA)**.
-- 💻 Aspiring Software Developer with an interest in Full Stack Development.
-- 🐍 Passionate about Python Programming and AI/ML.
-- 🌱 Currently learning **React.js, Flask, Machine Learning & Cloud Computing**.
-- 🔭 Working on **WasteNexa – IoT-Based Smart Waste Management & Route Optimization System**.
-- 🤖 Interested in Artificial Intelligence, IoT and automation.
-- 👯 Open to collaborating on Full Stack, AI/ML and Open Source projects.
-- 💡 Love building practical, real-world technology solutions.
-- 🎯 Goal: Become a skilled Software Developer and AI/ML Engineer.
-
-\<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,php,typescript](https://skillicons.dev/icons?i=python,cpp,java,js,php,typescript)" />
-\</p>
-
-### 🌐 Frontend Development
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" /> \</p>
-
-### ⚙️ Backend Development
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=flask,nodejs,express](https://skillicons.dev/icons?i=flask,nodejs,express)" /> \</p>
-
-### 🗄️ Database & Cloud
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,aws](https://skillicons.dev/icons?i=mysql,mongodb,firebase,aws)" /> \</p>
-
-### 🤖 AI / ML & Data Science
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=python,opencv,sklearn](https://skillicons.dev/icons?i=python,opencv,sklearn)" /> \</p>
-
-**Libraries:** NumPy | Pandas | Matplotlib | Scikit-learn | OpenCV
-
-### 🔧 Development Tools
-
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino,postman](https://skillicons.dev/icons?i=git,github,vscode,arduino,postman)" />
-\</p>
-
----
-
-## 🌟 Featured Projects
-
-### 1. ♻️ WasteNexa – Smart Waste Management System
-
-An IoT and AI-powered smart waste management platform designed to monitor dustbin fill levels and improve waste collection efficiency.
-
-**Technologies:**
-
-- ESP32 & Ultrasonic Sensors
-- Python & Flask
-- MySQL
-- Machine Learning
-- Interactive Dashboard
-- Route Optimization
-
-🔗 **Repository:** [View WasteNexa](https://github.com/pg35987711-hue/Iot-Smart-waste-management-Route-Optimization-project)
-
----
-
-### 2. 📊 Personal Budget Tracker
-
-A personal finance management application designed to track expenses, manage budgets and analyze spending patterns.
-
-**Technologies:** Python | Database | Data Analysis
-
-### 3. 🌐 Personal Portfolio Website
-
-A personal portfolio website showcasing my technical skills, projects and development journey.
-
-**Technologies:** HTML | CSS | JavaScript
-
----
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-### ⚡ GitHub Performance Overview
-
-\<img width="95%" src="[https://ghstats.dev/api/card?username=pg35987711-hue&theme=tokyonight](https://ghstats.dev/api/card?username=pg35987711-hue\&theme=tokyonight)" alt="GitHub Analytics"/>
-
-\<br/>\<br/>
-
-### 🔥 Contribution Streak
-
-\<img width="95%" src="[https://streak-stats.demolab.com/?user=pg35987711-hue&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=pg35987711-hue\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-\<br/>\<br/>
-
-### 📈 Contribution Activity
-
-\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
-\<img src="[https://ghstats.dev/api/card?username=pg35987711-hue&theme=tokyonight](https://ghstats.dev/api/card?username=pg35987711-hue\&theme=tokyonight)" width="95%" alt="GitHub Contribution Statistics"/>
-\</a>
-
-\</div>
-
----
-
-## 🏆 GitHub Achievements
-
-\<div align="center">
-
-\<a href="[https://github.com/pg35987711-hue?tab=repositories](https://github.com/pg35987711-hue?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Open%20Source-Contributor-success?style=for-the-badge&logo=github](https://img.shields.io/badge/Open%20Source-Contributor-success?style=for-the-badge\&logo=github)" />
-\</a>
-
-\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
-\<img src="[https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge\&logo=github)" />
-\</a>
-
-\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
-\<img src="[https://img.shields.io/badge/Building-Projects-orange?style=for-the-badge&logo=code](https://img.shields.io/badge/Building-Projects-orange?style=for-the-badge\&logo=code)" />
-\</a>
-
-\</div>
-
----
-
-## 🤝 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/pankaj-gupta-375084315/](https://www.linkedin.com/in/pankaj-gupta-375084315/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-\</a>
-
-\<a href="mailto\:pg35987711\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-
-\<a href="[https://www.instagram.com/itspankajgupta_07/](https://www.instagram.com/itspankajgupta_07/)">
-\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-\</a>
-
-\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-\</a>
-
-\<br/>\<br/>
-
-📧 **Email:** [pg35987711@gmail.com](mailto\:pg35987711@gmail.com)
-
-💼 **Resume:** [View My Resume](https://drive.google.com/file/d/1NC2tXS9E9VryN4whZYymlLUzNqOc-gCA/view)
-
-\</div>
-
----
-
-## 💭 Developer's Quote
-
-\<div align="center">
-
-### "Great things are built one line of code at a time."
-
-**Keep Learning | Keep Building | Keep Growing 🚀**
-
-\</div>
-
----
-
-\<div align="center">
-
-### ⭐ If you like my work, consider following me!
-
-**Thanks for visiting my GitHub profile!**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:7F00FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C2FF,100:7F00FF\&height=120\&section=footer)" width="100%"/>
-
-\</div>
+div align="center">Hi, I'm Pankaj Gupta 👋
+MCA Student · Aspiring Software Developer · Python & AI/ML Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Full+Stack+Development;Python+%26+Machine+Learning;IoT+%26+Smart+Technology;Building+Real-World+Projects;Always+Learning+and+Growing" alt="Typing SVG" />
+<a href="https://github.com/pg35987711-hue">
+  <img src="https://komarev.com/ghpvc/?username=pg35987711-hue&label=PROFILE%20VIEWS&color=2F81F7&style=for-the-badge" alt="Profile views"/>
+</a>
+<a href="https://github.com/pg35987711-hue?tab=followers">
+  <img src="https://img.shields.io/github/followers/pg35987711-hue?label=FOLLOWERS&style=for-the-badge&color=238636&logo=github" alt="GitHub followers"/>
+</a>
+<a href="https://github.com/pg35987711-hue?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-8957e5?style=for-the-badge&logo=github" alt="Repositories"/>
+</a></div>👨‍💻 About Me
+- 🎓 MCA student at COER University, Roorkee.
+- 💻 Interested in software development, backend engineering and full-stack applications.
+- 🐍 Exploring Python, Flask, React.js, Machine Learning and Cloud Computing.
+- ♻️ Building WasteNexa, an IoT-based smart waste management and route optimization project.
+- 🤖 Interested in practical applications of AI/ML, IoT and automation.
+- 🤝 Open to collaborating on meaningful Full Stack, Python, AI/ML and open-source projects.
+- ⚡ I enjoy turning ideas into useful, real-world technology projects.
+🧰 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,php,html,css,react,flask,nodejs,mysql,mongodb,firebase,aws,git,github,vscode,arduino&perline=9" alt="Technology stack"/>
+</p>Data & AI: NumPy · Pandas · Matplotlib · Scikit-learn · OpenCV
+Other areas: SQL · REST APIs · IoT · Data Structures · Object-Oriented Programming
+🚀 Featured Project
+<div align="center">♻️ WasteNexa — IoT Smart Waste Management & Route Optimization
+An integrated smart waste management project focused on monitoring bin fill levels and supporting more efficient waste collection.
+<a href="https://github.com/pg35987711-hue/Iot-Smart-waste-management-Route-Optimization-project">
+  <img src="https://img.shields.io/badge/Explore-WasteNexa%20Repository-238636?style=for-the-badge&logo=github" alt="Explore WasteNexa repository"/>
+</a>
+Tech: ESP32 · Ultrasonic Sensor · Python · Flask · MySQL · Machine Learning · Route Optimization
+</div><!-- Add more featured projects by copying this block and replacing OWNER and REPOSITORY.
+<div align="center">
+  <a href="https://github.com/OWNER/REPOSITORY">
+    <img src="https://img.shields.io/badge/View-Project%20Repository-238636?style=for-the-badge&logo=github" alt="View project repository"/>
+  </a>
+</div>
+-->📊 GitHub Analytics
+These cards are generated by a GitHub Actions workflow in this repository. Run the workflow once after adding the workflow file; it will create the assets/ images used below.
+
+<div align="center">Overview — Stars, Contributions, PRs & More
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg"/>
+  <img src="./assets/overview.light.svg" width="100%" alt="GitHub profile overview: stars, followers, contributions, pull requests and repositories"/>
+</picture>Contribution Activity & Streak
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg"/>
+  <img src="./assets/contributions.light.svg" width="100%" alt="GitHub contribution calendar and current and longest streak"/>
+</picture>Contribution History
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg"/>
+  <img src="./assets/lifetime.light.svg" width="100%" alt="GitHub contribution history by year"/>
+</picture>Commit Activity & Coding Rhythm
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cadence.dark.svg"/>
+  <img src="./assets/cadence.light.svg" width="100%" alt="Commit activity by weekday and hour"/>
+</picture>Top Languages
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg"/>
+  <img src="./assets/languages.light.svg" width="100%" alt="Programming language distribution across public repositories"/>
+</picture>Repository Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg"/>
+  <img src="./assets/repositories.light.svg" width="100%" alt="Repositories ranked by recent commit activity"/>
+</picture></div>🐍 Contribution Snake
+The snake image is generated by a separate GitHub Actions workflow only if you add the optional snake workflow. Until then, this section is intentionally not embedded so it cannot show a broken image.
+<!-- After setting up the snake workflow, uncomment:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pg35987711-hue/pg35987711-hue/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+</p>
+-->🤝 Let's Connect
+<div align="center"><a href="https://www.linkedin.com/in/pankaj-gupta-375084315/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:pg35987711@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.instagram.com/itspankajgupta_07/">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://github.com/pg35987711-hue">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+
+📄 View my resume
+📧 pg35987711@gmail.com
+</div><div align="center">“Great things are built one line of code at a time.”
+Keep Learning · Keep Building · Keep Growing 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:8957E5&height=110&section=footer" width="100%"
