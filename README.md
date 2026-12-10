@@ -1,41 +1,198 @@
-<h1 align="center">Hi 👋, I'm Pankaj Gupta</h1>
-<h3 align="center">MCA Student & Aspiring Software Developer / Python & AI/ML Engineer</h3>
+\<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pg35987711-hue&label=Profile%20views&color=0e75b6&style=flat" alt="pg35987711-hue" /> </p>
+# 👋 Hi, I'm Pankaj Gupta
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pg35987711-hue" alt="pg35987711-hue" /></a> </p>
+### MCA Student | Aspiring Software Developer | Python & AI/ML Enthusiast
 
-- 🔭 I’m currently working on [Iot Smart wwaste management & Route Optimization System](https://github.com/pg35987711-hue/Iot-Smart-waste-management-Route-Optimization-project)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+Enthusiast;Python+%7C+AI%2FML+Enthusiast;IoT+%26+Smart+Technology+Explorer;Building+Real-World+Projects;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00C2FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer+Enthusiast;Python+%7C+AI%2FML+Enthusiast;IoT+%26+Smart+Technology+Explorer;Building+Real-World+Projects;Always+Learning+Something+New)!" alt="Typing SVG" />
 
-- 🌱 I’m currently learning **React.js,Python,Flask,Machine Learning & Cloud Computing**
+\<br/>
 
-- 👯 I’m looking to collaborate on **Full Stack Developer/AI/ML & Open Source Projects**
+\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)"> \<img src="[https://komarev.com/ghpvc/?username=pg35987711-hue&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=pg35987711-hue\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/> \</a> \<a href="[https://github.com/pg35987711-hue?tab=followers](https://github.com/pg35987711-hue?tab=followers)"> \<img src="[https://img.shields.io/github/followers/pg35987711-hue?style=for-the-badge&logo=github&label=Followers&color=blue](https://img.shields.io/github/followers/pg35987711-hue?style=for-the-badge\&logo=github\&label=Followers\&color=blue)" alt="Followers"/> \</a> \<a href="[https://github.com/pg35987711-hue?tab=repositories](https://github.com/pg35987711-hue?tab=repositories)"> \<img src="[https://img.shields.io/github/stars/pg35987711-hue?style=for-the-badge&logo=github&label=Total%20Stars&color=yellow](https://img.shields.io/github/stars/pg35987711-hue?style=for-the-badge\&logo=github\&label=Total%20Stars\&color=yellow)" alt="Stars"/> \</a>
 
-- 🤝 I’m looking for help with **AI/ML,Iot Integration & Cloud Deployment**
+\</div>
 
-- 👨‍💻 All of my projects are available at [https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)
+---
 
-- 💬 Ask me about **Python,C++,Java,MySQL,HTML,CSS,Javascript**
+## 🚀 About Me
 
-- 📫 How to reach me **pg35987711@gmail.com**
+\<img align="right" alt="Coding GIF" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1NC2tXS9E9VryN4whZYymlLUzNqOc-gCA/view?usp=drivesdk](https://drive.google.com/file/d/1NC2tXS9E9VryN4whZYymlLUzNqOc-gCA/view?usp=drivesdk)
+- 🎓 Currently pursuing **Master of Computer Applications (MCA)**.
+- 💻 Aspiring Software Developer with an interest in Full Stack Development.
+- 🐍 Passionate about Python Programming and AI/ML.
+- 🌱 Currently learning **React.js, Flask, Machine Learning & Cloud Computing**.
+- 🔭 Working on **WasteNexa – IoT-Based Smart Waste Management & Route Optimization System**.
+- 🤖 Interested in Artificial Intelligence, IoT and automation.
+- 👯 Open to collaborating on Full Stack, AI/ML and Open Source projects.
+- 💡 Love building practical, real-world technology solutions.
+- 🎯 Goal: Become a skilled Software Developer and AI/ML Engineer.
 
-- ⚡ Fun fact **I love building real-world projects using technology**
+\<br clear="right"/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/pankaj-gupta-375084315?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/pankaj-gupta-375084315?utm_source=share_via&utm_content=profile&utm_medium=member_android" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/share/1dzhsv27no/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/share/1dzhsv27no/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/itspankajgupta_07?jplx=zte3y3c2bdj5ddrt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/itspankajgupta_07?jplx=zte3y3c2bdj5ddrt" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 🛠️ Tech Stack & Tools
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pg35987711-hue&show_icons=true&locale=en&layout=compact" alt="pg35987711-hue" /></p>
+### 💻 Programming Languages
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pg35987711-hue&show_icons=true&locale=en" alt="pg35987711-hue" /></p>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,php,typescript](https://skillicons.dev/icons?i=python,cpp,java,js,php,typescript)" />
+\</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pg35987711-hue&" alt="pg35987711-hue" /></p>
+### 🌐 Frontend Development
 
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" /> \</p>
+
+### ⚙️ Backend Development
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=flask,nodejs,express](https://skillicons.dev/icons?i=flask,nodejs,express)" /> \</p>
+
+### 🗄️ Database & Cloud
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,aws](https://skillicons.dev/icons?i=mysql,mongodb,firebase,aws)" /> \</p>
+
+### 🤖 AI / ML & Data Science
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=python,opencv,sklearn](https://skillicons.dev/icons?i=python,opencv,sklearn)" /> \</p>
+
+**Libraries:** NumPy | Pandas | Matplotlib | Scikit-learn | OpenCV
+
+### 🔧 Development Tools
+
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino,postman](https://skillicons.dev/icons?i=git,github,vscode,arduino,postman)" />
+\</p>
+
+---
+
+## 🌟 Featured Projects
+
+### 1. ♻️ WasteNexa – Smart Waste Management System
+
+An IoT and AI-powered smart waste management platform designed to monitor dustbin fill levels and improve waste collection efficiency.
+
+**Technologies:**
+
+- ESP32 & Ultrasonic Sensors
+- Python & Flask
+- MySQL
+- Machine Learning
+- Interactive Dashboard
+- Route Optimization
+
+🔗 **Repository:** [View WasteNexa](https://github.com/pg35987711-hue/Iot-Smart-waste-management-Route-Optimization-project)
+
+---
+
+### 2. 📊 Personal Budget Tracker
+
+A personal finance management application designed to track expenses, manage budgets and analyze spending patterns.
+
+**Technologies:** Python | Database | Data Analysis
+
+### 3. 🌐 Personal Portfolio Website
+
+A personal portfolio website showcasing my technical skills, projects and development journey.
+
+**Technologies:** HTML | CSS | JavaScript
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+### ⚡ GitHub Performance Overview
+
+\<img width="95%" src="[https://ghstats.dev/api/card?username=pg35987711-hue&theme=tokyonight](https://ghstats.dev/api/card?username=pg35987711-hue\&theme=tokyonight)" alt="GitHub Analytics"/>
+
+\<br/>\<br/>
+
+### 🔥 Contribution Streak
+
+\<img width="95%" src="[https://streak-stats.demolab.com/?user=pg35987711-hue&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=pg35987711-hue\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+
+\<br/>\<br/>
+
+### 📈 Contribution Activity
+
+\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
+\<img src="[https://ghstats.dev/api/card?username=pg35987711-hue&theme=tokyonight](https://ghstats.dev/api/card?username=pg35987711-hue\&theme=tokyonight)" width="95%" alt="GitHub Contribution Statistics"/>
+\</a>
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<a href="[https://github.com/pg35987711-hue?tab=repositories](https://github.com/pg35987711-hue?tab=repositories)">
+\<img src="[https://img.shields.io/badge/Open%20Source-Contributor-success?style=for-the-badge&logo=github](https://img.shields.io/badge/Open%20Source-Contributor-success?style=for-the-badge\&logo=github)" />
+\</a>
+
+\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
+\<img src="[https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge\&logo=github)" />
+\</a>
+
+\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
+\<img src="[https://img.shields.io/badge/Building-Projects-orange?style=for-the-badge&logo=code](https://img.shields.io/badge/Building-Projects-orange?style=for-the-badge\&logo=code)" />
+\</a>
+
+\</div>
+
+---
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/pankaj-gupta-375084315/](https://www.linkedin.com/in/pankaj-gupta-375084315/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+\</a>
+
+\<a href="mailto\:pg35987711\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.instagram.com/itspankajgupta_07/](https://www.instagram.com/itspankajgupta_07/)">
+\<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+\</a>
+
+\<a href="[https://github.com/pg35987711-hue](https://github.com/pg35987711-hue)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
+\</a>
+
+\<br/>\<br/>
+
+📧 **Email:** [pg35987711@gmail.com](mailto\:pg35987711@gmail.com)
+
+💼 **Resume:** [View My Resume](https://drive.google.com/file/d/1NC2tXS9E9VryN4whZYymlLUzNqOc-gCA/view)
+
+\</div>
+
+---
+
+## 💭 Developer's Quote
+
+\<div align="center">
+
+### "Great things are built one line of code at a time."
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ⭐ If you like my work, consider following me!
+
+**Thanks for visiting my GitHub profile!**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:7F00FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C2FF,100:7F00FF\&height=120\&section=footer)" width="100%"/>
+
+\</div>
